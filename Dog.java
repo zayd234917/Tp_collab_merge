@@ -8,7 +8,7 @@ public class Dog{
         this.age = a;
     }
     public void DogInfo(){
-        System.out.println("Dog's name:" + name);
+        System.out.println("Dog's first name:" + name);
         System.out.println("Dog's age" + age);
     }
     public void give_me_your_hand(){

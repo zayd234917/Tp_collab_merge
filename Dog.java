@@ -11,8 +11,13 @@ public class Dog{
         System.out.println("Dog's name:" + name);
         System.out.println("Dog's age" + age);
     }
+    public void give_me_your_hand(){
+        System.out.println(name + "give me your hand");
+    }
+    
     public static void main(String[] args) {
         Dog  mark = new Dog("mark",3);
         mark.DogInfo();
+        mark.give_me_your_hand();
     }
 }
